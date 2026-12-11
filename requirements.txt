@@ -1,0 +1,8 @@
+langchain_community==0.4.2
+langchain_core==1.9.4
+langchain_nvidia_ai_endpoints==1.5.0
+langchain_text_splitters==1.2.0
+openai==3.66.0
+python-dotenv==1.2.4
+Requests==2.34.2
+robyn==0.88.0
